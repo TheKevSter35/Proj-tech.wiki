@@ -1,4 +1,5 @@
 # Idee een Dating app voor studenten
+Er is niet echt een app voor studenten die willen daten met andere studenten. En de meeste gebruiken tinder. Maar tijdens je studententij wil je ook nieuwe mensen ontmoeten of zelfs daten met een student. Wel een leuk idee om je studenten nummer te kunnen verwerken zodat je kan zien dat je ook echt een student bent.
 
 ## 1. Perform a competitor analysis
 
