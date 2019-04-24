@@ -12,15 +12,16 @@
 * Interview vragen op je profielpagina om profiel uit te breiden.
 * Kan pas een bericht sturen als je full member bent.
 * Profile like kan wel
+* Pepper is meer voor serieuze relaties
 
 **Tinder**
-* Moet voornaam aangeven
-* Van te voren een vragenlijst invullen
-* Je moet aangeven waar je opzoek bent
-* Video/foto’s toevoegen aan profiel
-* Interview vragen op je profielpagina om profiel uit te breiden.
+* Gratis (Op de boosts na)
+* Simpel te gebruiken
+* foto’s toevoegen aan profiel
+* Linken met instagram, spotify, Facebook.
+* Like en super likes kunnen gegeven worden.
 * Kan pas een bericht sturen als je full member bent.
-* Profile like kan wel
+* Tinder is meer voor hookups dan serieuze relaties maar het is mogelijk.
 
 ## 2. Define user intentions
 * Looking for a date
@@ -33,11 +34,11 @@
 * Woman looking for Woman
 
 ## 4. Define user actions
-* Registering: Naam/Studentennummer/Wachtwood/ Vragen beantwoorden. 
-* Fill Profile: Foto’s/video’s, Informatie over jezelf. 
+* Registering: Naam/Studentennummer/Wachtwood/ Vragen beantwoorden. Sinds het voor de studenten is bedoeld had ik het idee om bij het registeren je studenten nummer toe te voegen. Eerste het weet zeker dat het een echte persoon is dus een nep account is niet mogelijk.  
+* Fill Profile: Foto’s/video’s, Informatie over jezelf. Net als bij Pepper een opties om foto's en video's te uploaden. en ook jezelf te omschrijven. 
 * Searching: Gebaseerd op de vragen die je antwoord krijg je een lijst met partners die matchen bij jouw antwoorden.
 * Upgrade account: (Nog niet zeker)
-* Chatting: Na een match kan je met elkaar praten. Ook is het mogelijk op fotos te sturen.
+* Chatting: Na een match kan je met elkaar praten. Ook is het mogelijk op foto's te sturen.
 
 ## 5. Define playful user interactions
 
