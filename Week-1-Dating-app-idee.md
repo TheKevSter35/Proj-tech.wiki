@@ -57,7 +57,7 @@ Coming later
 ![5 Stylesheet](https://user-images.githubusercontent.com/43183768/56679693-00884880-66c6-11e9-9d5b-3498f0eb3b15.jpg)
 
 ### Persona
-Coming later
+![Persona](https://user-images.githubusercontent.com/43183768/56735522-fb7ad600-6765-11e9-9a26-7a2703c12d00.jpg)
 
 ## 8. Make a start with the specifications of the product and verify your design choices.
 Coming soon
