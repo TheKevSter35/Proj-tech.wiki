@@ -52,3 +52,9 @@
 ## User journey
 
 ## Job Story's
+1. Wanneer ik een gematcht word. Wil ik zien met wie ik een match heb. Zodat ik met die persoon kan chatten.
+1. Wanneer ik de app opstart wil ik een overzicht van alle meldingen bekijken. Zodat ik altijd op de hoogte ben van alle berichten die ik mogelijk heb gemist.
+1. Wanneer ik mijn profile maak wil ik later wijzigen kan maken. Zodat ik mijn profile kan updaten met nieuwe content.
+1. Wanneer ik profile leuk vind Wil ik met de persoon kunnen chatten. Zodat ik niet hoef te wachten om terug geliked te worden.
+1. Wanneer ik op de app ziet. Wil ik een overzicht van alle gematched personen zien. Zodat ik kan chatten met die personen
+
