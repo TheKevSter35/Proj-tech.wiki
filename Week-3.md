@@ -50,3 +50,5 @@
 ![9a2d1eeac7e2c3fd8c1d9230a776ecbb](https://user-images.githubusercontent.com/43183768/57451429-83320b80-7261-11e9-9673-112c2a21c413.png)
 
 ## User journey
+
+## Job Story's
