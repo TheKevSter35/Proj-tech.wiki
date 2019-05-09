@@ -66,3 +66,6 @@ Coming later
 1. naar wat voor partner je zoekt.
 2. persoonlijke vragen zoals: Lievelings eten enz. 
 
+* Zijn profile makkelijk kunnen aanpassen. 
+* Meldingen terug kunnen zijn. (Matches , updates enz) zodat je niks mist
+* Studentennummer kunnen invullen tijdens het registeren
