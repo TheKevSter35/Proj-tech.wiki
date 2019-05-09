@@ -44,7 +44,9 @@ Er is niet echt een app voor studenten die willen daten met andere studenten. En
 ## 5. Define playful user interactions
 
 * Linking: Like een profile om mogelijk een match te krijgen.
-* Gifjes sturen in het gesprek 
+* Gifjes sturen in het gesprek
+* Met een persoon kunnen chaten
+ 
 
 ## 6. Create user journeys for users who are
 Coming later
@@ -60,4 +62,7 @@ Coming later
 ![Persona](https://user-images.githubusercontent.com/43183768/56735522-fb7ad600-6765-11e9-9a26-7a2703c12d00.jpg)
 
 ## 8. Make a start with the specifications of the product and verify your design choices.
-Coming soon
+* Wanneer je je account ziet te maken. antwoord je een aantal vragen om het zoeken van je lijst van je matches. Vragen zoals: (Pepper gebruikt afbeeldingen om je profiel te maken inplaats van vragen. Maar wat voor vragen moet ik nog kijken)
+1. naar wat voor partner je zoekt.
+2. persoonlijke vragen zoals: Lievelings eten enz. 
+
