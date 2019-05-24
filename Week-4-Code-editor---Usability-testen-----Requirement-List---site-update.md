@@ -57,7 +57,9 @@ gebruiker moet zijn profile kunnen aanpassen (info en foto)
 1. de static html is volledig overgezet naar EJS (Backend gedeelde)
 1. Kan de gebruikers informatie uit een database halen. 
 
+
 ### wat moet nog gebeuren
+1. het registeren moet extra input velden krijgen. Die kan de gekoppeld worden aan een profile pagina
 1. pop up krijgen van wanneer een match krijg. 
 1. Na een pop up een update krijgen op de notificatie pagina (nieuw match)
 1. foto kunnen uploaden tijdens het registreren.
