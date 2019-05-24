@@ -21,5 +21,6 @@ Usability test
 
 - Je ziet 1 persoon die je leuk vindt. Je wilt haar profiel bekijken hoe doe je dat?
 - Je wilt de persoon liken hoe doe je dat. 
-- Je wilt met een van je matches mee chaten hoe doe je dat.
+- Je wilt met een van je matches mee chatten hoe doe je dat.
 - Je wilt alle meldingen terug zien bijvoorbeeld wie laatst 
+- je wilt je profile aanpassen hoe doe je dat?
