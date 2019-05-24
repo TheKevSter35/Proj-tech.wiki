@@ -3,6 +3,7 @@
 ## Atom vs Vscode 
 
 **Atom** 
+
 Plus
 + Package kunnen downloaden
 + Workspaces inzetten
@@ -12,6 +13,7 @@ Min
 - Terminal niet ingebouwd
 
 **VS code**
+
 Plus
 + Package kunnen downloaden
 + Workspaces inzetten 
