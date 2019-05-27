@@ -54,22 +54,25 @@ De flow van de site werkt goed. op een paar visuele punten na is de styling en s
 * gebruiker moet kunnen inloggen
 * gebruiker moet een profile kunnen liken
 * gebruiker moet zijn profile kunnen aanpassen (info en foto)
-
+* gebruiker moet zijn profile kunnen verwijderen.
 
 ## Website updates
 ### Wat is gelukt
-1. het is bijna volledig responsive!!!
+1. het is volledig responsive!!!
 1. de static html is volledig overgezet naar EJS (Backend gedeelde)
 1. Gebruikers pagina is gebaseerd om de ingevulde registratie formulier.  
+1. Profile kan aangepast worden (database gegevens kunnen aanpassen).
+1. Profile kan gewist worden.
+
 
 
 ### wat moet nog gebeuren 
-1. Profile kunnen aanpassen (database gegevens kunnen aanpassen)
 1. pop up krijgen van wanneer een match krijgt. 
 1. foto kunnen uploaden tijdens het registreren.
 1. Na een pop up een update krijgen op de notificatie pagina (nieuw match)
+1. setting pagina met content verwerken.
 1. aparte database maken voor de andere gebruiker waarmee je gematched kan worden.
-1. site volledig responsive maken
+
 
 ## functies die niet door gaan
 1. chat functie (wordt lastig om het te maken)
