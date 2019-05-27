@@ -75,7 +75,7 @@ De flow van de site is goed. op een paar visuele punten na is de styling en stru
 
 
 ### wat moet nog gebeuren 
-1. pop up krijgen van wanneer een match krijgt. 
+1. pop up krijgen van wanneer je een match hebt. 
 1. foto kunnen uploaden tijdens het registreren.
 1. Na een pop up een update krijgen op de notificatie pagina (nieuw match)
 1. setting pagina met content verwerken.
