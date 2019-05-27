@@ -23,6 +23,13 @@ Plus
 Conclusie toch overgestapt
 Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaat werken. Wanneer je iets aanpast aan de backend dan zie je meteen of het werkt of niet. Ook is je omgeving aanpassen een stuk makkelijker en uitgebreider dan die van atom.
 
+### een lijst met extensions die ik gebruik voor VS code
+* Auto rename tag - Tags worden automatisch aangepast.
+* Beautify - om code netter te maken.
+* Dutch Code spell checker - voor de Nederlandse grammaticale foutjes.
+* Color highlight - css hexcodes worden met een achtergrond kleur aangegeven
+* HTML Boilerplate - standaard HTML opzet kunnen plaatsen zonder dat helemaal te typen.
+* Power Mode - extreem niet nuttig maar heel leuk. wanneer ik typ komt er vlammen tevoorschijn.
 
 ## Linter
 Ik heb gekozen voor eslint. Met eslint kan je makkelijk regels maken voor bijvoorbeeld het gebruik van '' in plaats van "". Voor als je in een team werkt kan iedereen de regels aanhouden. De linter support ook es6 javascript.
