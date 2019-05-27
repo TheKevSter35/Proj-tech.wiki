@@ -4,7 +4,6 @@
 1. Wireframe
 1. Screenshots van de app
 1. Job story
-1. User journey
 
 
 ## Nieuwe keuzes voor de app
@@ -49,12 +48,11 @@
 
 ![9a2d1eeac7e2c3fd8c1d9230a776ecbb](https://user-images.githubusercontent.com/43183768/57451429-83320b80-7261-11e9-9673-112c2a21c413.png)
 
-## User journey
 
 ## Job Story's
 1. Wanneer ik een gematcht word. Wil ik zien met wie ik een match heb. Zodat ik met die persoon kan chatten.
 1. Wanneer ik de app opstart wil ik een overzicht van alle meldingen bekijken. Zodat ik altijd op de hoogte ben van alle berichten die ik mogelijk heb gemist.
-1. Wanneer ik mijn profile maak wil ik later wijzigen kan maken. Zodat ik mijn profile kan updaten met nieuwe content.
-1. Wanneer ik profile leuk vind Wil ik met de persoon kunnen chatten. Zodat ik niet hoef te wachten om terug geliked te worden.
+1. Wanneer ik mijn profile maak wil ik later wijzigen kunnen maken. Zodat ik mijn profile kan updaten met nieuwe informatie over mezelf.
+1. Wanneer ik terug gelikt wordt  Wil ik met de persoon kunnen chatten. Zodat ik met de persoon een leuk gesprek kan uitvoeren.
 1. Wanneer ik op de app zit. Wil ik een overzicht van alle gematched personen zien. Zodat ik kan chatten met die personen
 
