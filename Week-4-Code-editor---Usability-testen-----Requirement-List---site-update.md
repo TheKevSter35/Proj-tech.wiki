@@ -24,6 +24,11 @@ Conclusie toch overgestapt
 Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaat werken. Wanneer je iets aanpast aan de backend dan zie je meteen of het werkt of niet. Ook is je omgeving aanpassen een stuk makkelijker en uitgebreider dan die van atom.
 
 
+## Linter
+Ik heb gekozen voor eslint. Met eslint kan je makkelijk regels maken voor bijvoorbeeld het gebruik van '' in plaats van "". Voor als je in een team werkt kan iedereen de regels aanhouden. De linter support ook es6 javascript.
+
+[eslint](https://www.npmjs.com/package/eslint)
+
 ## Usability test
 Getest door 3 personen.
 
