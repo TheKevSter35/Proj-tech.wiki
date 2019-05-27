@@ -54,7 +54,7 @@ Getest door 3 personen.
 - de edit button was niet duidelijke genoeg er moet dus een achtergrond kleur om de button komen.
 
 **Conclusie**
-De flow van de site werkt goed. op een paar visuele punten na is de styling en structuur in orde. 
+De flow van de site is goed. op een paar visuele punten na is de styling en structuur in orde. 
 
 ## Requirement List
 * gebruiker moet kunnen registeren.
