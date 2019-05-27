@@ -66,6 +66,8 @@ De flow van de site werkt goed. op een paar visuele punten na is de styling en s
 ## Website updates
 ### Wat is gelukt
 1. het is volledig responsive!!!
+![df5d3c250d5108d9544ca2400799eb0e](https://user-images.githubusercontent.com/43183768/58423702-05119980-8096-11e9-905e-ad9eee51e1d4.jpg)
+
 1. de static html is volledig overgezet naar EJS (Backend gedeelde)
 1. Gebruikers pagina is gebaseerd om de ingevulde registratie formulier.  
 1. Profile kan aangepast worden (database gegevens kunnen aanpassen).
