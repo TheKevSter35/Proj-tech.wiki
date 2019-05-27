@@ -24,7 +24,7 @@ Conclusie toch overgestapt
 Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaat werken. Wanneer je iets aanpast aan de backend dan zie je meteen of het werkt of niet. Ook is je omgeving aanpassen een stuk makkelijker en uitgebreider dan die van atom.
 
 ### een lijst met extensions die ik gebruik voor VS code
-* Auto rename tag - Tags worden automatisch aangepast.
+* Auto rename tag - Tags worden automatisch aangepast. Dus wanneer je een tag veranderd word het ook aangepast bij de sluittag
 * Beautify - om code netter te maken.
 * Dutch Code spell checker - voor de Nederlandse grammaticale foutjes.
 * Color highlight - css hexcodes worden met een achtergrond kleur aangegeven
@@ -72,7 +72,6 @@ De flow van de site werkt goed. op een paar visuele punten na is de styling en s
 1. Gebruikers pagina is gebaseerd om de ingevulde registratie formulier.  
 1. Profile kan aangepast worden (database gegevens kunnen aanpassen).
 1. Profile kan gewist worden.
-
 
 
 ### wat moet nog gebeuren 
