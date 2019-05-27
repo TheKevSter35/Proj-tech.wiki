@@ -84,9 +84,9 @@ De flow van de site werkt goed. op een paar visuele punten na is de styling en s
 
 
 ## functies die niet door gaan
-1. chat functie (wordt lastig om het te maken)
+1. Chat functie (wordt lastig om het te maken en kost veel tijd)
 1. Settings pagina werkbaar maken. (wordt nu gefaked. het is ook het minst belangrijke functie van de site)
-1. Vragenlijst maken. Wordt nu vervangen op filters net als tinden. Filters zoals leeftijd. afstand enz. Filters worden verwerkt in de settings pagina.
+1. Vragenlijst maken. Wordt nu vervangen op filters net als Tinder. Filters zoals leeftijd. afstand enz. Filters worden verwerkt in de settings pagina dus het wordt gefaked.
 
 
 
