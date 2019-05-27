@@ -58,9 +58,9 @@ De flow van de site is goed. op een paar visuele punten na is de styling en stru
 
 ## Requirement List
 * gebruiker moet kunnen registeren.
-* gebruiker moet kunnen inloggen
-* gebruiker moet een profile kunnen liken
-* gebruiker moet zijn profile kunnen aanpassen (info en foto)
+* gebruiker moet kunnen inloggen.
+* gebruiker moet een profile kunnen liken.
+* gebruiker moet zijn profile kunnen aanpassen (info en foto).
 * gebruiker moet zijn profile kunnen verwijderen.
 
 ## Website updates
