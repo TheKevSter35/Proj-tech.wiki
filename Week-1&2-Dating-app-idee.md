@@ -51,7 +51,7 @@ Pepper daar in tegen is toch meer serieuzer. Je krijg een paar vragen en aan han
 * Met een persoon kunnen chaten
  
 
-## 6. Create user journeys for users who are
+## 6. User journeys
 Van het gebruiken van de app
 
 ![User jounney](https://user-images.githubusercontent.com/43183768/58415210-08009000-807e-11e9-83ea-024a150f2047.jpg)
