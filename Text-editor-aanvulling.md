@@ -66,12 +66,12 @@ Ik gebruik thema Dark ++. Die is al ingebouwd in de editor.
 Extensions 
 Na het omgeving te aanpassen ging ik kijken wat voor handige extensions ik kan downloaden om het ontwikkelen wat makkelijker te maken. Onder is een lijst met extensions die ik gebruik. 
 
-**Auto rename tag** - Tags worden automatisch aangepast. Dus wanneer je een tag veranderd word het ook aangepast bij de sluittag. 
-**Beautify **- om code netter te maken. Een must voor mij .
-Dutch Code spell checker - voor de Nederlandse grammaticale foutjes.
-Color highlight - css hexcodes worden met een achtergrond kleur aangegeven dan zie ook meteen welke kleur de hexcolor bijvoorbeeld is. 
-HTML Boilerplate - standaard HTML opzet kunnen plaatsen zonder dat helemaal te typen bespaart wat tijd.
-Power Mode - extreem niet nuttig maar heel leuk. wanneer ik typ komen er vlammen tevoorschijn.
+* **Auto rename tag** - Tags worden automatisch aangepast. Dus wanneer je een tag veranderd word het ook aangepast bij de sluittag. 
+* **Beautify** - om code netter te maken. Een must voor mij .
+* **Dutch Code spell checker** - voor de Nederlandse grammaticale foutjes.
+* **Color highlight** - css hexcodes worden met een achtergrond kleur aangegeven dan zie ook meteen welke kleur de hexcolor bijvoorbeeld is. 
+* **HTML Boilerplate** - standaard HTML opzet kunnen plaatsen zonder dat helemaal te typen bespaart wat tijd.
+* **Power Mode** - extreem niet nuttig maar heel leuk. wanneer ik typ komen er vlammen tevoorschijn.
 
 
 ## Bronnen
