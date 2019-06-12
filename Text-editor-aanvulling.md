@@ -75,7 +75,7 @@ Na het omgeving te aanpassen ging ik kijken wat voor handige extensions ik kan d
 
 
 ## Bronnen
-https://insights.stackoverflow.com/survey/2019#technology-_-most-popular-development-environments
-https://notepad-plus-plus.org/ 
-https://atom.io/
-https://code.visualstudio.com/
+* https://insights.stackoverflow.com/survey/2019#technology-_-most-popular-development-environments
+* https://notepad-plus-plus.org/ 
+* https://atom.io/
+* https://code.visualstudio.com/
