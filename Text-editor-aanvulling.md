@@ -46,25 +46,34 @@ Visual Studio code is ontwikkeld door microsoft en is ook het meest gebruikt edi
 
 https://code.visualstudio.com/
 
-Plus
+**Plus**
 + Package kunnen downloaden
 + Workspaces inzetten 
 + Terminal ingebouwd
 + Omgeving kunnen aanpassen. Theme, font, enz.
 + Werkt met Github
 
+**min**
+- Kan de terminal niet aanpassen.
+
 
 ## Mijn keuze
-Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaat werken. Wanneer je iets aanpast aan de backend dan zie je meteen of het werkt of niet. Ook is je omgeving aanpassen een stuk makkelijker en uitgebreider dan die van atom. Ook is er zoveel keuzes met 
+Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaat werken. Wanneer je iets aanpast aan de backend dan zie je meteen of het werkt of niet. Ook is je omgeving aanpassen een stuk makkelijker en uitgebreider dan die van atom. 
 
-Thema
+Ook gebruik in de ingebouwde terminal inplaats van de command prompt van windows. Met de terminal kan ik makkelijker mijn app testen om te kijken of alles werkt wat moet werken. En meteen ook de errors kunnen zien. ook is het mogelijk om meerdere terminals open te hebben. Dus bijvoorbeeld 1 voor het test van je app. en 1 voor bijvoorbeeld mongodb als je via de terminal de database wil updaten. 
+
+ik heb mijn command prompt niet aangepast omdat ik het niet echt vaak gebruik. En op VS code kan ik de terminal niet aanpassen maar het is voor mij niet nodig. 
+
+![22bdf6ce41e8f409da3f459d6c1636ee](https://user-images.githubusercontent.com/43183768/59360711-e3204400-8d30-11e9-81bc-ebcddccc9979.jpg)
+
+## Thema
 
 Ik gebruik thema Dark ++. Die is al ingebouwd in de editor.
 
 ![7d1cd8b001f389e45b7b472d06b42474](https://user-images.githubusercontent.com/43183768/59354201-e6adce00-8d24-11e9-8841-d4d869ee4c53.png)
 
-Extensions 
-Na het omgeving te aanpassen ging ik kijken wat voor handige extensions ik kan downloaden om het ontwikkelen wat makkelijker te maken. Onder is een lijst met extensions die ik gebruik. 
+## packages 
+Na het omgeving te aanpassen ging ik kijken wat voor handige packages ik kan downloaden om het ontwikkelen wat makkelijker te maken. Onder is een lijst met packages die ik gebruik. 
 
 * **Auto rename tag** - Tags worden automatisch aangepast. Dus wanneer je een tag veranderd word het ook aangepast bij de sluittag. 
 * **Beautify** - om code netter te maken. Een must voor mij .
