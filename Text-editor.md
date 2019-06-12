@@ -1,0 +1,78 @@
+## Onderzoek Text editor 
+
+Voor een ontwikkelaar is het belangrijk om de juiste text editor te vinden die voor hem of haar makkelijk te gebruiken is. Ook is het belangrijk dat een ontwikkelaar zijn eigen omgeving kan maken. Denk aan een dark mode, packages enz. Ik heb 3 text editors vergeleken en de plus en min punten naar voren gezet. 
+
+### Notepad ++
+![scsh_gui_verticalDocList](https://user-images.githubusercontent.com/43183768/59352644-76ea1400-8d21-11e9-8c93-0b4950d17bde.png)
+
+_Funfact Notepad++ was mijn eerste editor die ik had gebruikt. _
+
+https://notepad-plus-plus.org/
+Notepad ++ is een editor dat gebaseerd is op [Scintella](https://www.scintilla.org/) editor. Notepad ++  werkt aleen op MS windows omgeving en is opgebouwd in C++.
+
+**Plus**
++ laag power gebruik
++ Gebruikt weinig mb's 
++ Omgeving kunnen aanpassen. Theme, font
++ erg makkelijke te gebruiken
+
+**Min**
+- Terminal niet ingebouwd
+- geen Packages kunnen downloaden
+- Alleen voor Windows gebruikers
+
+###  Atom
+![0_EnmRJpzzoZcbt-0f_](https://user-images.githubusercontent.com/43183768/59352530-338fa580-8d21-11e9-88b5-83e6765c89b5.png)
+
+Atom is ontwikkeld door Github en gemaakt in Node.js. omdat het gemaakt is door Github is het verbonden met github.com. het is minder bekend dan de andere 2 editors maar door vele ontwikkelaars gebruikt. 
+
+https://atom.io/
+
+**Plus**
++ Package kunnen downloaden
++ Workspaces inzetten
++ Omgeving kunnen aanpassen. Theme, font, enz
++ je kan 
+
+**Min**
+- Terminal niet ingebouwd
+- veel met shortkeys werken. moet je ze wel eerst kennen natuurlijk.
+
+**Visual Studio code**
+![vscode-cordova-main](https://user-images.githubusercontent.com/43183768/59353852-2a540800-8d24-11e9-943d-77ff6f8f5c00.png)
+
+Visual Studio code is ontwikkeld door microsoft en is ook het meest gebruikt editor die er bestaat. het was in 2015 uitgekomen. 
+
+https://code.visualstudio.com/
+
+Plus
++ Package kunnen downloaden
++ Workspaces inzetten 
++ Terminal ingebouwd
++ Omgeving kunnen aanpassen. Theme, font, enz.
++ Werkt met Github
+
+
+## Mijn keuze
+Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaat werken. Wanneer je iets aanpast aan de backend dan zie je meteen of het werkt of niet. Ook is je omgeving aanpassen een stuk makkelijker en uitgebreider dan die van atom. Ook is er zoveel keuzes met 
+
+Thema
+
+Ik gebruik thema Dark ++. Die is al ingebouwd in de editor.
+
+![7d1cd8b001f389e45b7b472d06b42474](https://user-images.githubusercontent.com/43183768/59354201-e6adce00-8d24-11e9-8841-d4d869ee4c53.png)
+
+Extensions 
+Na het omgeving te aanpassen ging ik kijken wat voor handige extensions ik kan downloaden om het ontwikkelen wat makkelijker te maken. Onder is een lijst met extensions die ik gebruik. 
+
+**Auto rename tag** - Tags worden automatisch aangepast. Dus wanneer je een tag veranderd word het ook aangepast bij de sluittag. 
+**Beautify **- om code netter te maken. Een must voor mij .
+Dutch Code spell checker - voor de Nederlandse grammaticale foutjes.
+Color highlight - css hexcodes worden met een achtergrond kleur aangegeven dan zie ook meteen welke kleur de hexcolor bijvoorbeeld is. 
+HTML Boilerplate - standaard HTML opzet kunnen plaatsen zonder dat helemaal te typen bespaart wat tijd.
+Power Mode - extreem niet nuttig maar heel leuk. wanneer ik typ komen er vlammen tevoorschijn.
+
+
+## Bronnen
+https://insights.stackoverflow.com/survey/2019#technology-_-most-popular-development-environments
+
