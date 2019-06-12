@@ -7,8 +7,9 @@ Voor een ontwikkelaar is het belangrijk om de juiste text editor te vinden die v
 
 _Funfact Notepad++ was mijn eerste editor die ik had gebruikt. _
 
-https://notepad-plus-plus.org/
 Notepad ++ is een editor dat gebaseerd is op [Scintella](https://www.scintilla.org/) editor. Notepad ++  werkt aleen op MS windows omgeving en is opgebouwd in C++.
+
+https://notepad-plus-plus.org/
 
 **Plus**
 + laag power gebruik
@@ -75,4 +76,6 @@ Power Mode - extreem niet nuttig maar heel leuk. wanneer ik typ komen er vlammen
 
 ## Bronnen
 https://insights.stackoverflow.com/survey/2019#technology-_-most-popular-development-environments
-
+https://notepad-plus-plus.org/ 
+https://atom.io/
+https://code.visualstudio.com/
