@@ -39,7 +39,7 @@ https://atom.io/
 - Terminal niet ingebouwd
 - veel met shortkeys werken. moet je ze wel eerst kennen natuurlijk.
 
-**Visual Studio code**
+## Visual Studio code
 ![vscode-cordova-main](https://user-images.githubusercontent.com/43183768/59353852-2a540800-8d24-11e9-943d-77ff6f8f5c00.png)
 
 Visual Studio code is ontwikkeld door microsoft en is ook het meest gebruikt editor die er bestaat. het was in 2015 uitgekomen. 
