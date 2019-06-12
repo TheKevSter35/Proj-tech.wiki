@@ -37,8 +37,15 @@ ES lint is een open source project ontwikkeld door Nickolas C. Zajas in 2013. Me
 
 ## Conclusie
 
-Ik heb gekozen om met ESlint te gaan werken. ESlint is veel duidelijker en makkelijker te gebruiken in vergeleken met JSlint. Ook is de documentatie erg goed gemaakt. ESlint is helemaat perfect als je in een team werkt zodat iedereen ongeveer op 1 manier kunnen coderen. 
-
+Ik heb gekozen om met ESlint te gaan werken. ESlint is veel duidelijker en makkelijker te gebruiken in vergeleken met JSlint. Ook is de documentatie erg goed gemaakt. ESlint is helemaat perfect als je in een team werkt zodat iedereen ongeveer op 1 manier kunnen coderen. Zelf gebruik ik "" dan '' omdat ik dat al gewend ben.
+```
+{
+    "rules": {
+        "semi": ["error", "always"],
+        "quotes": ["off", "double"]
+    }
+}
+```
 ## Bronnen 
 https://en.wikipedia.org/wiki/JSLint
 
