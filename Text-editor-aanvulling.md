@@ -5,7 +5,7 @@ Voor een ontwikkelaar is het belangrijk om de juiste text editor te vinden die v
 ### Notepad ++
 ![scsh_gui_verticalDocList](https://user-images.githubusercontent.com/43183768/59352644-76ea1400-8d21-11e9-8c93-0b4950d17bde.png)
 
-_Funfact Notepad++ was mijn eerste editor die ik had gebruikt. _
+_Funfact Notepad++ was mijn eerste editor die ik had gebruikt._
 
 Notepad ++ is een editor dat gebaseerd is op [Scintella](https://www.scintilla.org/) editor. Notepad ++  werkt aleen op MS windows omgeving en is opgebouwd in C++.
 
