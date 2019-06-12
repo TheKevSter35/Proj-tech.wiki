@@ -62,9 +62,11 @@ Ik heb voor VS code gekozen omdat ik binnen dit project veel met de terminal gaa
 
 Ook gebruik in de ingebouwde terminal inplaats van de command prompt van windows. Met de terminal kan ik makkelijker mijn app testen om te kijken of alles werkt wat moet werken. En meteen ook de errors kunnen zien. ook is het mogelijk om meerdere terminals open te hebben. Dus bijvoorbeeld 1 voor het test van je app. en 1 voor bijvoorbeeld mongodb als je via de terminal de database wil updaten. 
 
-ik heb mijn command prompt niet aangepast omdat ik het niet echt vaak gebruik. En op VS code kan ik de terminal niet aanpassen maar het is voor mij niet nodig. 
-
 ![22bdf6ce41e8f409da3f459d6c1636ee](https://user-images.githubusercontent.com/43183768/59360711-e3204400-8d30-11e9-81bc-ebcddccc9979.jpg)
+
+ik heb mijn command prompt niet aangepast omdat ik het niet echt vaak gebruik maar ook omdat er weinig aan te passen is. Je vooral de kleur en lettertype aanpassen. En op VS code kan ik de terminal niet aanpassen maar het is voor mij niet nodig. 
+
+![188e897b286edc4f4d80578406b62b68](https://user-images.githubusercontent.com/43183768/59361398-12838080-8d32-11e9-84c5-786c934acb8c.png)
 
 ## Thema
 
